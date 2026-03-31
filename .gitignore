@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+
+# OS files
+Thumbs.db
+.DS_Store
